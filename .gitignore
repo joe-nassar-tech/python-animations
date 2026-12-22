@@ -3,3 +3,5 @@ __pycache__/
 *.py[cod]
 *.partial.mp4
 *.partial.png
+.hourglass-*/
+animations/002-christmas-hourglass/hourglass-frame-*.png

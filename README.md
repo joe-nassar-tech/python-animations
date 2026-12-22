@@ -2,37 +2,43 @@
 
 **Joe Nassar** · [Instagram @joe.nassar.404](https://www.instagram.com/joe.nassar.404/) · [joenassar.info](https://joenassar.info)
 
-Seen the flowers on Instagram? Watch the full animation, run it on your computer, or explore the Python code that opens each petal.
+Seen one of these animations on Instagram? Watch the full Reel, zoom in on the ASCII artwork, or run the Python code on your computer.
 
-[Download the video](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/main/animations/001-luminous-peonies/animate_peonies.mp4) · [Download the project ZIP](https://github.com/joe-nassar-tech/python-animations/archive/refs/heads/main.zip) · [Set up Python and FFmpeg](SETUP.md)
+[Download the project ZIP](https://github.com/joe-nassar-tech/python-animations/archive/refs/heads/main.zip) · [Set up Python and FFmpeg](SETUP.md)
 
 ## Animation library
 
+<a href="animations/002-christmas-hourglass/christmas_hourglass.png"><img src="animations/002-christmas-hourglass/christmas_hourglass.png" width="252" alt="A gold hourglass with an inverted winter village and a glowing Christmas tree"></a>
+<a href="animations/001-luminous-peonies/luminous_peonies.png"><img src="animations/001-luminous-peonies/luminous_peonies.png" width="252" alt="Three glowing pink peonies drawn with tiny text characters on black"></a>
+
 | No. | Animation | Duration | Format | Files |
 | --- | --- | --- | --- | --- |
+| 002 | [The Christmas Hourglass](animations/002-christmas-hourglass/) | 26 s | 1080 × 1920 · 30 fps | [MP4](animations/002-christmas-hourglass/animate_hourglass.mp4) · [Cover](animations/002-christmas-hourglass/christmas_hourglass.png) · [Source](animations/002-christmas-hourglass/christmas_hourglass.py) |
 | 001 | [Luminous Peonies](animations/001-luminous-peonies/) | 15 s | 1080 × 1920 · 30 fps | [MP4](animations/001-luminous-peonies/animate_peonies.mp4) · [PNG](animations/001-luminous-peonies/luminous_peonies.png) · [Source](animations/001-luminous-peonies/animate_peonies.py) |
 
-<a href="animations/001-luminous-peonies/luminous_peonies.png"><img src="animations/001-luminous-peonies/luminous_peonies.png" width="270" alt="Three glowing pink peonies drawn with tiny text characters on black"></a>
+**The Christmas Hourglass — When Time Becomes Magic** · Watch the glass and gold frame draw themselves around a snowy village. At midnight, the hourglass turns and a Christmas tree grows from a falling spark. The terminal beneath the scene scrolls through the Python behind each shot. [Explore the drawing, code and music](animations/002-christmas-hourglass/README.md).
 
-## Run Luminous Peonies
+## Play an animation
 
-**On your phone**, open the video link above. No installation is needed.
+**On your phone**, choose an MP4 above and tap **Download raw file** if GitHub shows a file preview. You can also open the video directly from the extracted project ZIP.
 
 **On a computer**, follow the [one-time setup guide](SETUP.md) for Windows, macOS, or Linux. Then open a terminal in the folder containing this README and run the command for your system.
 
-**Windows PowerShell**
+**Windows PowerShell** · Run one line at a time.
 
 ```powershell
+.\.venv\Scripts\python.exe animations/002-christmas-hourglass/animate_hourglass.py
 .\.venv\Scripts\python.exe animations/001-luminous-peonies/animate_peonies.py
 ```
 
-**macOS or Linux**
+**macOS or Linux** · Run one line at a time.
 
 ```bash
+.venv/bin/python animations/002-christmas-hourglass/animate_hourglass.py
 .venv/bin/python animations/001-luminous-peonies/animate_peonies.py
 ```
 
-The player loops the included MP4. Press **Space** to start over or **Esc** to close it.
+The player loops the included MP4. Press **Space** to start over or **Esc** to close it. In The Christmas Hourglass, press **M** to toggle the music.
 
 ## How the Python files work together
 
@@ -41,8 +47,10 @@ Open an animation’s folder to find its Python scripts. The filenames vary by a
 | Script | What it does | Luminous Peonies example |
 | --- | --- | --- |
 | Artwork | Draws the scene and saves a PNG. Edit this file to change shapes, colors, lighting, or texture. | [`luminous_peonies.py`](animations/001-luminous-peonies/luminous_peonies.py) |
-| Animation | Plays the MP4. With `--render`, it updates the scene frame by frame and exports a new video. Edit this file to change motion, timing, or the scrolling terminal. | [`animate_peonies.py`](animations/001-luminous-peonies/animate_peonies.py) |
+| Animation | Plays the MP4. With `--render`, it updates the scene frame by frame and exports a new video. In Luminous Peonies, this file also controls timing and the scrolling terminal. | [`animate_peonies.py`](animations/001-luminous-peonies/animate_peonies.py) |
 
-**Keep both scripts in the same folder.** The animation script imports the artwork script and calls it to draw each frame. You can run the animation directly without generating the PNG first.
+**Keep each animation’s files together.** The animation script imports the artwork script and calls it to draw each frame. You can run the animation directly without generating the PNG first.
+
+For The Christmas Hourglass, the [source guide](animations/002-christmas-hourglass/README.md#inside-the-hourglass) shows where to edit the drawing, camera, terminal and music. [Preview one frame](animations/002-christmas-hourglass/README.md#preview-a-single-frame) to check your changes before rendering all 780 frames.
 
 **Try a small change.** In `animate_peonies.py`, change `START` to `np.array([.89, 1.25, 1.72])` to open the top flower first. [Render a new video](SETUP.md#render-your-changes) to see the difference. Playing the saved movie alone won't show edits to the code.

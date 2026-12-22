@@ -2,7 +2,7 @@
 
 [Back to the animation library](README.md)
 
-These steps are for running or editing the code on a computer. To watch on a phone, [open the MP4](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/main/animations/001-luminous-peonies/animate_peonies.mp4).
+These steps are for running or editing the code on a computer. To watch on a phone, choose an MP4 in the [animation library](README.md#animation-library).
 
 ## 1. Download and open the project
 
@@ -82,9 +82,13 @@ python3.14 -m venv .venv
 
 Python should report `3.14.x`, and `pip check` should report no broken requirements. A window should play a 15-second loop with three pink peonies and a scrolling code panel. **Space** replays the movie. **Esc** closes the window.
 
-Next time, run only the last command for your system. Using the Python executable inside `.venv` selects the correct packages without activating the environment.
+The same environment runs [The Christmas Hourglass](animations/002-christmas-hourglass/README.md). Next time, choose one of the [playback commands](README.md#play-an-animation). Using the Python executable inside `.venv` selects the correct packages without activating the environment.
 
 ## Render your changes
+
+For **002 · The Christmas Hourglass**, follow the [hourglass export instructions](animations/002-christmas-hourglass/README.md#rebuild-the-reel). The renderer draws a separate cover and synthesizes the music in Python. You can also [preview a single frame](animations/002-christmas-hourglass/README.md#preview-a-single-frame) before exporting the full 26 seconds.
+
+### 001 · Luminous Peonies
 
 Close the player first. **Rendering replaces the MP4 in the animation folder.** Save a separate copy if you want to keep the original. The commands below reuse its soundtrack and use two workers to limit memory use. Rendering all 450 frames can take several minutes. Allow time for the 3D models to load before the first progress message.
 
@@ -114,4 +118,4 @@ Close the player first. **Rendering replaces the MP4 in the animation folder.** 
 | Unknown encoder `libx264` | Install an FFmpeg build with H.264 encoding support. |
 | Rendering runs out of memory | Use `--jobs 1` and close other memory-intensive applications. |
 | No window appears | Use a desktop session with a display. The player needs a graphical window. |
-| The video looks the same after editing | Run the render command, wait for `450/450 frames` and the command to finish, then reopen the player. |
+| The video looks the same after editing | Run the render command, wait for it to finish, then reopen the player. The peonies have 450 frames and the hourglass has 780. |
