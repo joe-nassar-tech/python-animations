@@ -80,6 +80,8 @@ python3.14 -m venv .venv
 
 ## 3. Check playback
 
+For [Botanical Bouquet](animations/004-botanical-bouquet/README.md), run the still renderer first to check OpenGL. The peonies example below renders a silent movie on first launch, which can take several minutes.
+
 Python should report `3.14.x`, and `pip check` should report no broken requirements. A window should play a 15-second loop with three pink peonies and a scrolling code panel. **Space** replays the movie. **Esc** closes the window.
 
 The same environment runs [The Christmas Hourglass](animations/002-christmas-hourglass/README.md) and [The Tiny Christmas Island](animations/003-tiny-christmas-island/README.md). Next time, choose one of the [playback commands](README.md#play-an-animation). Using the Python executable inside `.venv` selects the correct packages without activating the environment.
@@ -106,22 +108,21 @@ For **002 · The Christmas Hourglass**, follow the [hourglass export instruction
 
 ### 001 · Luminous Peonies
 
-Close the player first. **Rendering replaces the MP4 in the animation folder.** Save a separate copy if you want to keep the original. The commands below reuse its soundtrack and use two workers to limit memory use. Rendering all 450 frames can take several minutes. Allow time for the 3D models to load before the first progress message.
+Close the player first. **Rendering replaces the MP4 in the animation folder.** Save a separate copy if you want to keep the original. The commands below use two workers to limit memory use. Rendering all 450 frames can take several minutes. Allow time for the 3D models to load before the first progress message.
 
 **Windows PowerShell**
 
 ```powershell
-.\.venv\Scripts\python.exe animations/001-luminous-peonies/animate_peonies.py --render --jobs 2 --audio animations/001-luminous-peonies/animate_peonies.mp4
+.\.venv\Scripts\python.exe animations/001-luminous-peonies/animate_peonies.py --render --jobs 2
 ```
 
 **macOS or Linux**
 
 ```bash
-.venv/bin/python animations/001-luminous-peonies/animate_peonies.py --render --jobs 2 --audio animations/001-luminous-peonies/animate_peonies.mp4
+.venv/bin/python animations/001-luminous-peonies/animate_peonies.py --render --jobs 2
 ```
 
-- For a silent video, omit `--audio` and the path after it. If the MP4 is missing, the normal playback command renders a silent video before opening the player.
-- For your own soundtrack, replace the audio path with a file containing an AAC audio track.
+- To include music, append `--audio path/to/music.m4a` to the render command. If the MP4 is missing, the normal playback command renders a silent video before opening the player.
 - For the still image, use the playback command with `luminous_peonies.py` in place of `animate_peonies.py`. It replaces the PNG and opens a preview. Fonts can change the appearance of the letters between computers.
 
 ## Troubleshooting

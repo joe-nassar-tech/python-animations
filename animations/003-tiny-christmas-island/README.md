@@ -2,9 +2,9 @@
 
 **003** · Joe Nassar · [@joe.nassar.404](https://www.instagram.com/joe.nassar.404/) · [joenassar.info](https://joenassar.info)
 
-[Watch the Reel](animate_island.mp4) · [Open the cover](tiny_christmas_island.png) · [Animation library](../../README.md)
+[Watch the Reel](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/003-tiny-christmas-island/animate_island.mp4) · [Open the cover](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/003-tiny-christmas-island/tiny_christmas_island.png) · [Animation library](../../README.md)
 
-<a href="tiny_christmas_island.png"><img src="tiny_christmas_island.png" width="360" alt="A tiny Santa, a sparkling fir and a snowy island inside a glass globe on a walnut base"></a>
+<a href="https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/003-tiny-christmas-island/tiny_christmas_island.png"><img src="https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/003-tiny-christmas-island/tiny_christmas_island.png" width="360" alt="A tiny Santa, a sparkling fir and a snowy island inside a glass globe on a walnut base"></a>
 
 A bell chimes as a snowflake lands. Two threads of light trace a floating island, a fir unfolds and Santa walks through the snow with a sack over his shoulder. Follow the star from his mitten to the treetop. The music falls silent for half a second before the lights come on.
 
@@ -14,7 +14,9 @@ The terminal and credits leave 456 pixels clear at the bottom for captions and 1
 
 ## Play the Reel
 
-On a phone, open the [MP4](animate_island.mp4). If GitHub shows a file preview, choose **Download raw file**.
+The first local run renders the video before playback. Later runs reuse the saved file.
+
+On a phone, open the [MP4](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/003-tiny-christmas-island/animate_island.mp4). If GitHub shows a file preview, choose **Download raw file**.
 
 On a computer, follow the [one-time setup guide](../../SETUP.md). If you have an older installation, [update the project packages](../../SETUP.md#render-your-changes) to install ModernGL. Run the command for your system from the **project root**, the folder containing `requirements.txt`.
 

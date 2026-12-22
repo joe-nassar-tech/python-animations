@@ -1,9 +1,31 @@
+# Local Python environment and tools
 .venv/
+venv/
 __pycache__/
 *.py[cod]
-*.partial.mp4
-*.partial.png
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated artwork, audio and video
+*.png
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.gif
+renders/
+output/
 .hourglass-*/
-animations/002-christmas-hourglass/hourglass-frame-*.png
 .island-*/
-animations/003-tiny-christmas-island/island-frame-*.png
+.bouquet-*/
+
+# Private publishing scripts and assets
+instagram-edit/

@@ -6,27 +6,41 @@ Seen one of these animations on Instagram? Watch the full Reel, explore the artw
 
 [Download the project ZIP](https://github.com/joe-nassar-tech/python-animations/archive/refs/heads/main.zip) · [Set up Python and FFmpeg](SETUP.md)
 
+## Botanical Bouquet · 004
+
+Four sunflowers open among crimson roses and lavender sprigs. Newspaper folds around the stems, then a satin bow ties itself. The terminal types the Python that draws each part.
+
+[Set up the environment](SETUP.md), then run these commands from the repository root with the virtual environment active.
+
+```sh
+python animations/004-botanical-bouquet/studio.py
+python animations/004-botanical-bouquet/animate.py
+```
+
+Open `animations/004-botanical-bouquet/renders/` for the finished PNG and silent MP4. [Explore the math and adjust the timing](animations/004-botanical-bouquet/README.md).
+
 ## Animation library
 
-<a href="animations/003-tiny-christmas-island/tiny_christmas_island.png"><img src="animations/003-tiny-christmas-island/tiny_christmas_island.png" width="252" alt="Santa waves beside a glowing tree in a snow globe with Joyeux Noël in gold"></a>
-<a href="animations/002-christmas-hourglass/christmas_hourglass.png"><img src="animations/002-christmas-hourglass/christmas_hourglass.png" width="252" alt="A gold hourglass with an inverted winter village and a glowing Christmas tree"></a>
-<a href="animations/001-luminous-peonies/luminous_peonies.png"><img src="animations/001-luminous-peonies/luminous_peonies.png" width="252" alt="Three glowing pink peonies drawn with tiny text characters on black"></a>
+The ZIP contains source and documentation. The gallery links to archived renders of the first three animations.
+
+<a href="https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/003-tiny-christmas-island/tiny_christmas_island.png"><img src="https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/003-tiny-christmas-island/tiny_christmas_island.png" width="252" alt="Santa waves beside a glowing tree in a snow globe with Joyeux Noël in gold"></a>
+<a href="https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/002-christmas-hourglass/christmas_hourglass.png"><img src="https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/002-christmas-hourglass/christmas_hourglass.png" width="252" alt="A gold hourglass with an inverted winter village and a glowing Christmas tree"></a>
+<a href="https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/001-luminous-peonies/luminous_peonies.png"><img src="https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/001-luminous-peonies/luminous_peonies.png" width="252" alt="Three glowing pink peonies drawn with tiny text characters on black"></a>
 
 | No. | Animation | Duration | Format | Files |
 | --- | --- | --- | --- | --- |
-| 003 | [The Tiny Christmas Island](animations/003-tiny-christmas-island/) | 22 s | 1080 × 1920 · 30 fps | [MP4](animations/003-tiny-christmas-island/animate_island.mp4) · [Cover](animations/003-tiny-christmas-island/tiny_christmas_island.png) · [Source](animations/003-tiny-christmas-island/tiny_christmas_island.py) |
-| 002 | [The Christmas Hourglass](animations/002-christmas-hourglass/) | 26 s | 1080 × 1920 · 30 fps | [MP4](animations/002-christmas-hourglass/animate_hourglass.mp4) · [Cover](animations/002-christmas-hourglass/christmas_hourglass.png) · [Source](animations/002-christmas-hourglass/christmas_hourglass.py) |
-| 001 | [Luminous Peonies](animations/001-luminous-peonies/) | 15 s | 1080 × 1920 · 30 fps | [MP4](animations/001-luminous-peonies/animate_peonies.mp4) · [PNG](animations/001-luminous-peonies/luminous_peonies.png) · [Source](animations/001-luminous-peonies/animate_peonies.py) |
+| 004 | [Botanical Bouquet](animations/004-botanical-bouquet/) | 15 s | 1080 × 1920 · 60 fps | [Render guide](animations/004-botanical-bouquet/README.md) · [Source](animations/004-botanical-bouquet/bouquet.py) |
+| 003 | [The Tiny Christmas Island](animations/003-tiny-christmas-island/) | 22 s | 1080 × 1920 · 30 fps | [MP4](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/003-tiny-christmas-island/animate_island.mp4) · [Cover](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/003-tiny-christmas-island/tiny_christmas_island.png) · [Source](animations/003-tiny-christmas-island/tiny_christmas_island.py) |
+| 002 | [The Christmas Hourglass](animations/002-christmas-hourglass/) | 26 s | 1080 × 1920 · 30 fps | [MP4](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/002-christmas-hourglass/animate_hourglass.mp4) · [Cover](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/002-christmas-hourglass/christmas_hourglass.png) · [Source](animations/002-christmas-hourglass/christmas_hourglass.py) |
+| 001 | [Luminous Peonies](animations/001-luminous-peonies/) | 15 s | 1080 × 1920 · 30 fps | [MP4](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/001-luminous-peonies/animate_peonies.mp4) · [PNG](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/001-luminous-peonies/luminous_peonies.png) · [Source](animations/001-luminous-peonies/animate_peonies.py) |
 
 **The Tiny Christmas Island** · One snowflake draws an island. Santa brings the last ornament. Watch his mitten and listen for the half second of silence as the star lands. [Explore the 3D scene, the Python terminal and the score](animations/003-tiny-christmas-island/README.md).
 
 **The Christmas Hourglass — When Time Becomes Magic** · Watch the glass and gold frame draw themselves around a snowy village. At midnight, the hourglass turns and a Christmas tree grows from a falling spark. The terminal beneath the scene scrolls through the Python behind each shot. [Explore the drawing, code and music](animations/002-christmas-hourglass/README.md).
 
-## Play an animation
+## Play animations 001–003
 
-**On your phone**, choose an MP4 above and tap **Download raw file** if GitHub shows a file preview. You can also open the video directly from the extracted project ZIP.
-
-**On a computer**, follow the [one-time setup guide](SETUP.md) for Windows, macOS, or Linux. Then open a terminal in the folder containing this README and run the command for your system.
+Open an archived MP4 above or follow the [setup guide](SETUP.md) and choose a command below. The first run renders the movie locally and can take several minutes. Subsequent runs play the saved movie.
 
 **Windows PowerShell** · Run one line at a time.
 
@@ -44,7 +58,7 @@ Seen one of these animations on Instagram? Watch the full Reel, explore the artw
 .venv/bin/python animations/001-luminous-peonies/animate_peonies.py
 ```
 
-The player loops the included MP4. Press **Space** to start over or **Esc** to close it. In both Christmas animations, press **M** to toggle the music.
+The player loops the local MP4. Press **Space** to start over or **Esc** to close it. In both Christmas animations, press **M** to toggle the music.
 
 ## How the Python files work together
 

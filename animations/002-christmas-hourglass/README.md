@@ -2,15 +2,17 @@
 
 **002** · Joe Nassar · [@joe.nassar.404](https://www.instagram.com/joe.nassar.404/) · [joenassar.info](https://joenassar.info)
 
-[Watch the Reel](animate_hourglass.mp4) · [Download the Reel cover](christmas_hourglass.png) · [Animation library](../../README.md)
+[Watch the Reel](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/002-christmas-hourglass/animate_hourglass.mp4) · [Download the Reel cover](https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/002-christmas-hourglass/christmas_hourglass.png) · [Animation library](../../README.md)
 
-<a href="christmas_hourglass.png"><img src="christmas_hourglass.png" width="360" alt="An inverted village spills starlight through a golden hourglass onto a decorated Christmas tree"></a>
+<a href="https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/002-christmas-hourglass/christmas_hourglass.png"><img src="https://raw.githubusercontent.com/joe-nassar-tech/python-animations/a0289617bbd47ef4ab34e3d7efc7b0bd580ad529/animations/002-christmas-hourglass/christmas_hourglass.png" width="360" alt="An inverted village spills starlight through a golden hourglass onto a decorated Christmas tree"></a>
 
 Four sparks trace the glass. Golden pillars meet at the rubies, cottages light up under a crescent moon, and a shooting star reaches the church at midnight. Watch what happens when the hourglass turns.
 
 Python draws each frame from geometry, particles and printable characters. The scrolling terminal shows excerpts from the local source files, complete with line numbers. The music and sound effects come from NumPy.
 
 ## Play the Reel
+
+The first local run renders the video before playback. Later runs reuse the saved file.
 
 Open the MP4 in a video player, or follow the [Python and FFmpeg setup guide](../../SETUP.md) and run the command for your system from the **project root**.
 
