@@ -34,9 +34,15 @@ Seen the flowers on Instagram? Watch the full animation, run it on your computer
 
 The player loops the included MP4. Press **Space** to start over or **Esc** to close it.
 
-## How the flowers work
+## How the Python files work together
 
-- [The artwork](animations/001-luminous-peonies/luminous_peonies.py) builds curved petals, lights their folds, and draws the scene with tiny text characters. Zoom in on the [full-size PNG](animations/001-luminous-peonies/luminous_peonies.png) to see the letters.
-- [The animation](animations/001-luminous-peonies/animate_peonies.py) grows the stems, opens each flower, and moves the threads, mist, and sparkles. The scrolling terminal reads lines from the same script.
+Open an animation’s folder to find its Python scripts. The filenames vary by animation. Here’s how to choose which file to run or edit, using Luminous Peonies as an example.
+
+| Script | What it does | Luminous Peonies example |
+| --- | --- | --- |
+| Artwork | Draws the scene and saves a PNG. Edit this file to change shapes, colors, lighting, or texture. | [`luminous_peonies.py`](animations/001-luminous-peonies/luminous_peonies.py) |
+| Animation | Plays the MP4. With `--render`, it updates the scene frame by frame and exports a new video. Edit this file to change motion, timing, or the scrolling terminal. | [`animate_peonies.py`](animations/001-luminous-peonies/animate_peonies.py) |
+
+**Keep both scripts in the same folder.** The animation script imports the artwork script and calls it to draw each frame. You can run the animation directly without generating the PNG first.
 
 **Try a small change.** In `animate_peonies.py`, change `START` to `np.array([.89, 1.25, 1.72])` to open the top flower first. [Render a new video](SETUP.md#render-your-changes) to see the difference. Playing the saved movie alone won't show edits to the code.
