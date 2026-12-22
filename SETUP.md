@@ -56,11 +56,11 @@ Continue to [Create the environment](#create-the-environment).
 
 ### Linux
 
-On Ubuntu or Debian, install FFmpeg and the font used for the reference artwork.
+On Ubuntu or Debian, install FFmpeg, DejaVu fonts and the graphics libraries for the island.
 
 ```bash
 sudo apt update
-sudo apt install ffmpeg fonts-dejavu-core
+sudo apt install ffmpeg fonts-dejavu-core libegl1 libgl1-mesa-dri
 ```
 
 If your distribution provides Python 3.14, install `python3.14` and `python3.14-venv` through its package manager. Otherwise, use a Python version manager such as [uv](https://docs.astral.sh/uv/getting-started/installation/) and run `uv python install 3.14`. Keep your system Python in place.
@@ -82,9 +82,25 @@ python3.14 -m venv .venv
 
 Python should report `3.14.x`, and `pip check` should report no broken requirements. A window should play a 15-second loop with three pink peonies and a scrolling code panel. **Space** replays the movie. **Esc** closes the window.
 
-The same environment runs [The Christmas Hourglass](animations/002-christmas-hourglass/README.md). Next time, choose one of the [playback commands](README.md#play-an-animation). Using the Python executable inside `.venv` selects the correct packages without activating the environment.
+The same environment runs [The Christmas Hourglass](animations/002-christmas-hourglass/README.md) and [The Tiny Christmas Island](animations/003-tiny-christmas-island/README.md). Next time, choose one of the [playback commands](README.md#play-an-animation). Using the Python executable inside `.venv` selects the correct packages without activating the environment.
 
 ## Render your changes
+
+For **003 · The Tiny Christmas Island**, [preview one frame](animations/003-tiny-christmas-island/README.md#preview-a-single-frame) before you [rebuild the Reel](animations/003-tiny-christmas-island/README.md#rebuild-the-reel). Drawing the 3D scene requires an OpenGL 3.3 context. Linux uses EGL. Playing the included MP4 skips 3D rendering.
+
+If you set up this project before the island was added, install the updated packages from the project root.
+
+**Windows PowerShell**
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+**macOS or Linux**
+
+```bash
+.venv/bin/python -m pip install -r requirements.txt
+```
 
 For **002 · The Christmas Hourglass**, follow the [hourglass export instructions](animations/002-christmas-hourglass/README.md#rebuild-the-reel). The renderer draws a separate cover and synthesizes the music in Python. You can also [preview a single frame](animations/002-christmas-hourglass/README.md#preview-a-single-frame) before exporting the full 26 seconds.
 
@@ -114,8 +130,9 @@ Close the player first. **Rendering replaces the MP4 in the animation folder.** 
 | --- | --- |
 | Python or FFmpeg command not found | Reopen the terminal and check the version commands. On Windows, try `python --version` if `py` is missing. If it reports 3.14, use `python -m venv .venv`. |
 | Cannot find `requirements.txt` | Run `dir` on Windows or `ls` on macOS and Linux. Open the folder containing that file. |
-| No module named `pygame` or `numpy` | Repeat the installation command using the Python executable inside `.venv`. The package named `pygame-ce` supplies the `pygame` import. |
+| No module named `pygame`, `numpy` or `moderngl` | Repeat the installation command using the Python executable inside `.venv`. The package named `pygame-ce` supplies the `pygame` import. |
 | Unknown encoder `libx264` | Install an FFmpeg build with H.264 encoding support. |
-| Rendering runs out of memory | Use `--jobs 1` and close other memory-intensive applications. |
+| OpenGL 3.3 unavailable | Update the graphics driver and try the island preview from a local desktop. On Ubuntu or Debian, check that `libegl1` and `libgl1-mesa-dri` are installed. You can still open the included MP4. |
+| Rendering runs out of memory | Close other memory-intensive applications. For 001 and 002, add `--jobs 1`. |
 | No window appears | Use a desktop session with a display. The player needs a graphical window. |
-| The video looks the same after editing | Run the render command, wait for it to finish, then reopen the player. The peonies have 450 frames and the hourglass has 780. |
+| The video looks the same after editing | Run the render command, wait for it to finish, then reopen the player. The peonies have 450 frames, the hourglass has 780 and the island has 660. |

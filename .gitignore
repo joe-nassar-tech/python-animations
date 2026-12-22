@@ -5,3 +5,5 @@ __pycache__/
 *.partial.png
 .hourglass-*/
 animations/002-christmas-hourglass/hourglass-frame-*.png
+.island-*/
+animations/003-tiny-christmas-island/island-frame-*.png
